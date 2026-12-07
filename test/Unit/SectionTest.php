@@ -89,21 +89,21 @@ final class SectionTest extends Framework\TestCase
     }
 
     /**
-     * @return iterable<string, array{0: string}>
+     * @return \Generator<string, array{0: string}>
      */
     public static function provideValue(): iterable
     {
         $values = [
-            'added',
-            'changed',
-            'deprecated',
-            'removed',
-            'fixed',
-            'security',
+            'added' => 'added',
+            'changed' => 'changed',
+            'deprecated' => 'deprecated',
+            'fixed' => 'fixed',
+            'removed' => 'removed',
+            'security' => 'security',
         ];
 
-        foreach ($values as $value) {
-            yield $value => [
+        foreach ($values as $key => $value) {
+            yield $key => [
                 $value,
             ];
         }
