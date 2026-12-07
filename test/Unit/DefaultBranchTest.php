@@ -42,7 +42,7 @@ final class DefaultBranchTest extends Framework\TestCase
     }
 
     /**
-     * @return iterable<string, array{0: string}>
+     * @return \Generator<string, array{0: string}>
      */
     public static function provideInvalidValue(): iterable
     {
@@ -76,7 +76,7 @@ final class DefaultBranchTest extends Framework\TestCase
     }
 
     /**
-     * @return iterable<string, array{0: string}>
+     * @return \Generator<string, array{0: string}>
      */
     public static function provideValidValue(): iterable
     {
