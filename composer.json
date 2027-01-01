@@ -29,7 +29,6 @@
     "ergebnis/phpstan-rules": "^2.22.0",
     "ergebnis/phpunit-slow-test-detector": "^2.29.0",
     "ergebnis/rector-config": "~0.10.0",
-    "ergebnis/rector-rules": "^1.26.1",
     "fakerphp/faker": "^1.24.1",
     "infection/infection": "~0.26.6",
     "phpstan/extension-installer": "^1.4.4",
@@ -37,7 +36,6 @@
     "phpstan/phpstan-phpunit": "^2.1.11",
     "phpstan/phpstan-strict-rules": "^2.1.3",
     "phpunit/phpunit": "^9.6.33",
-    "rector/rector": "^2.7.0",
     "shipmonk/composer-dependency-analyser": "^1.8.4"
   },
   "autoload": {
