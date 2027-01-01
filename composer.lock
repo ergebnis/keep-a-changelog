@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9e8d1186b10bc6ca70844d8bcb4edc0d",
+    "content-hash": "a1137a54c7992f655404bf3b072ded15",
     "packages": [
         {
             "name": "ergebnis/version",
@@ -1492,16 +1492,16 @@
         },
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.26.0",
+            "version": "1.26.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce"
+                "reference": "2f39fbe8126046b6fc1ff4522f88dea35a4f71a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/f1f0d91a9a19728002c6c57421606b39ceb943ce",
-                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/2f39fbe8126046b6fc1ff4522f88dea35a4f71a4",
+                "reference": "2f39fbe8126046b6fc1ff4522f88dea35a4f71a4",
                 "shasum": ""
             },
             "require": {
@@ -1561,7 +1561,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2027-01-01T17:44:22+00:00"
+            "time": "2027-01-01T22:18:01+00:00"
         },
         {
             "name": "erickskrauch/php-cs-fixer-custom-fixers",
